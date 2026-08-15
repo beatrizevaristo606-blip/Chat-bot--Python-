@@ -1,0 +1,27 @@
+print("🤖 Chatbot: Olá! Eu sou seu chatbot!")
+print("🤖 Chatbot: Digite 'sair' quando quiser encerrar a conversa.")
+
+while True:
+    mensagem = input("Você: ").lower()
+
+    if mensagem == "sair":
+        print("🤖 Chatbot: Até mais! 👋")
+        break
+
+    elif "oi" in mensagem or "olá" in mensagem or "ola" in mensagem:
+        print("🤖 Chatbot: Olá! Tudo bem? 😊")
+
+    elif "nome" in mensagem:
+        print("🤖 Chatbot: Eu sou um chatbot criado em Python!")
+
+    elif "tudo bem" in mensagem:
+        print("🤖 Chatbot: Estou bem! Obrigado por perguntar. 😄")
+
+    elif "ajuda" in mensagem:
+        print("🤖 Chatbot: Posso conversar com você e responder algumas perguntas simples.")
+
+    elif "obrigado" in mensagem or "obrigada" in mensagem:
+        print("🤖 Chatbot: Por nada! 😊")
+
+    else:
+        print("🤖 Chatbot: Desculpe, ainda não sei responder essa pergunta.")
